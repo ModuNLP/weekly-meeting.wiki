@@ -53,7 +53,7 @@
 	- [A Joint Model of Intent Determination and Slot Filling for Spoken Language Understanding](https://pdfs.semanticscholar.org/1f9e/2d6df1eaaf04aebf428d9fa9a9ffc89e373c.pdf) 
 	- [OneNet: Joint Domain, Intent, Slot Prediction for Spoken Language Understanding](https://arxiv.org/abs/1801.05149)
 - recent
-	- [BERT for Joint Intent Classification and Slot Filling](https://arxiv.org/abs/1902.10909)
+	- ~~[BERT for Joint Intent Classification and Slot Filling](https://arxiv.org/abs/1902.10909)~~
 ### 3. Dialogue state tracking
 - baseline
 	- [Neural Belief Tracker: Data-Driven Dialogue State Tracking](https://arxiv.org/abs/1606.03777)
