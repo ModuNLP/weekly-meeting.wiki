@@ -72,4 +72,4 @@
 	- [Speech-XLNET: Unsupervised Acoustic Model Pretraining For Self-Attention Networks](https://arxiv.org/abs/1910.10387)	
   - [SpeechBERT: Cross-Modal Pre-trained Language Model for End-to-end Spoken Question Answering](https://arxiv.org/abs/1910.11559)
 	- [Speech Model Pre-training for End-to-End Spoken Language Understanding](https://arxiv.org/abs/1904.03670)
-  - [Understanding Semantics from Speech Through Pre-training](https://arxiv.org/abs/1909.10924)
+  - ~~[Understanding Semantics from Speech Through Pre-training](https://arxiv.org/abs/1909.10924)~~
