@@ -25,7 +25,7 @@
 	- ~~[ALBERT: A Lite BERT for Self-supervised Learning of Language Representation](https://arxiv.org/abs/1909.11942)~~
 ## 6. Summarization
 -	baseline (Extractive, Abstractive)
-	- [Get to the point: Summarization with pointer-generator networks](https://arxiv.org/abs/1704.04368)
+	- ~~[Get to the point: Summarization with pointer-generator networks](https://arxiv.org/abs/1704.04368)~~
 - recent
 	- Extractive
 		- [Text Summarization with Pretrained Encoders](https://arxiv.org/abs/1908.08345)
