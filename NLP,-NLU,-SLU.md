@@ -66,7 +66,7 @@
 	- [Towards End-to-end Spoken Language Understanding](https://ieeexplore.ieee.org/abstract/document/8461785) (only intent)	
 	- [Spoken Language Understanding without Speech Recognition](https://ieeexplore.ieee.org/abstract/document/8461718) (only intent)	
 	- [From Audio to Semantics: Approaches to end-to-end spoken language understanding](https://arxiv.org/abs/1809.09190) (intent and slot filling)
-	- [Recent Advances in End-to-End Spoken Language Understanding](https://arxiv.org/abs/1909.13332) (intent and slot filling)
+	- ~~[Recent Advances in End-to-End Spoken Language Understanding](https://arxiv.org/abs/1909.13332) (intent and slot filling)~~
 ###  2. Pretraining
 - recent
 	- [Speech-XLNET: Unsupervised Acoustic Model Pretraining For Self-Attention Networks](https://arxiv.org/abs/1910.10387)	
