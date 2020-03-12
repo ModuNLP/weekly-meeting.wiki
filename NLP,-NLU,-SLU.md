@@ -17,10 +17,10 @@
 - baseline 
 	- [Attention-Based Bidirectional Long Short-Term Memory Networks for Relation Classification](http://www.aclweb.org/anthology/P16-2034)
 - recent
-	- X [Matching the Blanks: Distributional Similarity for Relation Learning](https://www.aclweb.org/anthology/P19-1279)
+	- ~~ [Matching the Blanks: Distributional Similarity for Relation Learning](https://www.aclweb.org/anthology/P19-1279)~~
 ## 5. Question answering
 - baseline
-	- X [Bidirectional attention flow for machine comprehension](https://arxiv.org/abs/1611.01603)
+	- ~~ [Bidirectional attention flow for machine comprehension](https://arxiv.org/abs/1611.01603)~~
 - recent
 	- [ALBERT: A Lite BERT for Self-supervised Learning of Language Representation](https://arxiv.org/abs/1909.11942)
 ## 6. Summarization
