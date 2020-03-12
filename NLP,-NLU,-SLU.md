@@ -20,9 +20,9 @@
 	- ~~ [Matching the Blanks: Distributional Similarity for Relation Learning](https://www.aclweb.org/anthology/P19-1279)~~
 ## 5. Question answering
 - baseline
-	- ~~ [Bidirectional attention flow for machine comprehension](https://arxiv.org/abs/1611.01603)~~
+	- ~~[Bidirectional attention flow for machine comprehension](https://arxiv.org/abs/1611.01603)~~
 - recent
-	- [ALBERT: A Lite BERT for Self-supervised Learning of Language Representation](https://arxiv.org/abs/1909.11942)
+	- ~~[ALBERT: A Lite BERT for Self-supervised Learning of Language Representation](https://arxiv.org/abs/1909.11942)~~
 ## 6. Summarization
 -	baseline (Extractive, Abstractive)
 	- [Get to the point: Summarization with pointer-generator networks](https://arxiv.org/abs/1704.04368)
