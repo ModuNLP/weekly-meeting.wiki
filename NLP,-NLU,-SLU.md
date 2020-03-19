@@ -25,15 +25,15 @@
 	- [ALBERT: A Lite BERT for Self-supervised Learning of Language Representation](https://arxiv.org/abs/1909.11942)
 ## 6. Summarization
 -	baseline (Extractive, Abstractive)
-	- [Get to the point: Summarization with pointer-generator networks](https://arxiv.org/abs/1704.04368)
+	- ~~[Get to the point: Summarization with pointer-generator networks](https://arxiv.org/abs/1704.04368)~~
 - recent
 	- Extractive
-		- [Text Summarization with Pretrained Encoders](https://arxiv.org/abs/1908.08345)
+		- ~~[Text Summarization with Pretrained Encoders](https://arxiv.org/abs/1908.08345)~~
 	- Abstractive
-		- [BART: Denoising Sequence-to-Sequence Pre-training for Natural Language Generation, Translation, and Comprehension](https://arxiv.org/abs/1910.13461)
+		- ~~[BART: Denoising Sequence-to-Sequence Pre-training for Natural Language Generation, Translation, and Comprehension](https://arxiv.org/abs/1910.13461)~~
 ## 7. Co-reference resolution
 - baseline
-	- [End-to-end Neural Coreference Resolution](https://arxiv.org/abs/1707.07045)
+	- ~~[End-to-end Neural Coreference Resolution](https://arxiv.org/abs/1707.07045)~~
 - recent
 	- [BERT for Coreference Resolution: Baselines and Analysis](https://arxiv.org/abs/1908.09091)
 ## 8. Grammatical error correction
