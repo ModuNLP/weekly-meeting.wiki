@@ -40,7 +40,7 @@
 - baseline
 	- [Approaching Neural Grammatical Error Correction as a Low-Resource Machine Translation Task](https://arxiv.org/abs/1804.05940)
 - recent
-	- [Improving Grammatical Error Correction via Pre-Training a Copy-Augmented Architecture with Unlabeled Data](https://arxiv.org/abs/1903.00138)
+	- ~~[Improving Grammatical Error Correction via Pre-Training a Copy-Augmented Architecture with Unlabeled Data]~~(https://arxiv.org/abs/1903.00138)
 	- ~~[A Neural Grammatical Error Correction System Built on Better Pre-training and Sequential Transfer Learning](https://arxiv.org/abs/1907.01256) (Kakao brain)~~
 
 ---
