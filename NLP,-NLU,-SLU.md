@@ -2,7 +2,7 @@
 ## 1. Information retrieval
 - recent
 	- [Simple Applications of BERT for Ad Hoc Document Retrieval](https://arxiv.org/abs/1903.10972)
-	- [Deeper Text Understanding for IR with Contextual Neural Language Modeling](https://dl.acm.org/doi/abs/10.1145/3331184.3331303)
+	- ~~[Deeper Text Understanding for IR with Contextual Neural Language Modeling]~~(https://dl.acm.org/doi/abs/10.1145/3331184.3331303)
 ## 2. Named entity recognition, Part-of-speech tagging
 - baseline
 	- [Bidirectional LSTM-CRF Models for Sequence Tagging](https://arxiv.org/abs/1508.01991)
